@@ -3,7 +3,7 @@
   AGE GROUP BINARY CLASSIFICATION — HACKATHON SOLUTION
   Problem : Predict 'Adult' (0) vs 'Senior' (1)
   Metric  : F1-Score (binary, pos_label=1 → Senior)
-  Authors : Generated pipeline — Kaggle Grandmaster level
+  Authors : Generated pipeline — Anany Tripathi
 ================================================================================
 
 DESIGN DECISIONS & HYPERPARAMETER RATIONALE
